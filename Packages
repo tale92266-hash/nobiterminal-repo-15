@@ -778,6 +778,34 @@ MD5sum: 212334f9f4bb576ec45a40431955ffe4
 SHA1: f8867b91b42c50763a297b8b97a3ba6745c7cb78
 SHA256: b93d22aec40ce6f121f56b728d13a8107d2b9ba80aa9b1e038686fa94170650c
 
+Package: mupdf-tools
+Architecture: aarch64
+Installed-Size: 580
+Maintainer: @termux
+Version: 1.28.7-1
+Homepage: https://mupdf.com/
+Depends: openssl, mupdf (= 1.28.7-1)
+Description: Lightweight PDF and XPS viewer (utilities)
+Filename: ./mupdf-tools_1.28.7-1_aarch64.deb
+Size: 143076
+MD5sum: 415947cfcd8d67040c7e3fe4be2a91d2
+SHA1: 9c994880d243c65f3d8a22496886dc0c4f023f1c
+SHA256: d7b3d5764d444463ac4828f85312d430c871f996aa88f51ed7394a16fc93e965
+
+Package: mupdf
+Architecture: aarch64
+Installed-Size: 58992
+Maintainer: @termux
+Version: 1.28.7-1
+Homepage: https://mupdf.com/
+Depends: brotli, freetype, gumbo-parser, harfbuzz, jbig2dec, leptonica, libandroid-shmem, libc++, libjpeg-turbo, openjpeg, tesseract, zlib
+Description: Lightweight PDF and XPS viewer (library)
+Filename: ./mupdf_1.28.7-1_aarch64.deb
+Size: 28050352
+MD5sum: d88a43d16986aa8e6b2f38adc2d9404c
+SHA1: 6a634ba31e8c2a86c63503a10a86dc2064154fa4
+SHA256: 2149899abd3788a63cdd5fc72066bce2049220532d49ea38c01383ed79e62e1a
+
 Package: nala
 Architecture: aarch64
 Installed-Size: 7348
@@ -961,6 +989,20 @@ Size: 3912924
 MD5sum: 2b5fbbb7e22138d2827dbdb1494a16f7
 SHA1: d67b09c2f70c097953ffb5695384a6e7aea98c4a
 SHA256: bf519faa00672637f7ba366185ac5f64e13ce89260b4ac688b08f5b34c19bb26
+
+Package: python-mupdf
+Architecture: aarch64
+Installed-Size: 16288
+Maintainer: @termux
+Version: 1.28.7-1
+Homepage: https://mupdf.com/
+Depends: python, mupdf (= 1.28.7-1)
+Description: Lightweight PDF and XPS viewer (Python bindings)
+Filename: ./python-mupdf_1.28.7-1_aarch64.deb
+Size: 1982440
+MD5sum: d9b4b988a1e2cb1c1072336bb742c4a6
+SHA1: 8525e94f4165bfc53650075045231c7f26bff11b
+SHA256: 154db105827b6d6fff4b529fd8e82aa0241173158f5dcc92b77e01488b030158
 
 Package: python-pandas
 Architecture: aarch64
