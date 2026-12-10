@@ -108,6 +108,34 @@ MD5sum: 2851dd971f09c611f179b1e2cc01a4db
 SHA1: 45e51a230d6c6b2174f70c96fb31723d55a26a1a
 SHA256: 770dcfa4db419c02859fcfa9c0c5244bdb91443222a43b9a310fc571ca46c02d
 
+Package: cups-static
+Architecture: aarch64
+Installed-Size: 4176
+Maintainer: @termux
+Version: 2.4.21-1
+Homepage: https://www.cups.org/
+Depends: cups (= 2.4.21-1)
+Description: Static libraries for cups
+Filename: ./cups-static_2.4.21-1_aarch64.deb
+Size: 735140
+MD5sum: b22b7cd3ac49654f8d3e98554f67f0c2
+SHA1: 2c82cccbdd15c161234a0f619424dba09a729705
+SHA256: 74c9ffd31510f7713346072ad27d4e1a9971ade681aebe578b32533961c1affa
+
+Package: cups
+Architecture: aarch64
+Installed-Size: 11880
+Maintainer: @termux
+Version: 2.4.21-1
+Homepage: https://www.cups.org/
+Depends: libc++, libcrypt, libgnutls, libiconv, zlib
+Description: Common UNIX Printing System
+Filename: ./cups_2.4.21-1_aarch64.deb
+Size: 5161256
+MD5sum: 04fc1b1399a4eeecf1dc692c9c87609f
+SHA1: 3296b4814167146ad245a1d18a04878a88ba8cad
+SHA256: d0c1a0dc236ace6b62745c1ddb94f4b6e5275535980553d6abd942aef06b1de8
+
 Package: darcs
 Architecture: aarch64
 Installed-Size: 48372
