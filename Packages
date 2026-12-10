@@ -54,6 +54,19 @@ MD5sum: ee8c475da926222c4586fe44a884e4b9
 SHA1: 469dbc61c1af2af7799e6a7b6412bc6e6c639e55
 SHA256: 4cfa4b7ea8a06ff90fccde8a95ecf174e5c19839d704909eb5051b014a107c53
 
+Package: croc
+Architecture: aarch64
+Installed-Size: 23188
+Maintainer: @termux
+Version: 1:11.7.2-1
+Homepage: https://github.com/schollz/croc
+Description: Easily and securely send things from one computer to another
+Filename: ./croc_1:11.7.2-1_aarch64.deb
+Size: 5910892
+MD5sum: 2851dd971f09c611f179b1e2cc01a4db
+SHA1: 45e51a230d6c6b2174f70c96fb31723d55a26a1a
+SHA256: 770dcfa4db419c02859fcfa9c0c5244bdb91443222a43b9a310fc571ca46c02d
+
 Package: dnote-server
 Architecture: aarch64
 Installed-Size: 14080
