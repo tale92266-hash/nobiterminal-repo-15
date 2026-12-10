@@ -286,6 +286,19 @@ MD5sum: e8ba5b058ea129c26cc987623b1d8d4b
 SHA1: f5a55a727b5c354664d64ea08ee40069562c7a21
 SHA256: 989190d50e67a69e72d0c9bbfee298f40c78265d8492bd000c11c4ff822fdfd2
 
+Package: glab-cli
+Architecture: aarch64
+Installed-Size: 59372
+Maintainer: @termux
+Version: 1.138.0-1
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: A GitLab CLI tool bringing GitLab to your command line
+Filename: ./glab-cli_1.138.0-1_aarch64.deb
+Size: 14259236
+MD5sum: 396c37fc1cc8f4d308926afe18f0e757
+SHA1: 4ad5e1e6fbc317e91e38877fec092721e407520e
+SHA256: fb3189204008662eec09b6e6c4daf5de5e5d2a7a465033dba07e133534bd7826
+
 Package: gmic-gm
 Architecture: aarch64
 Installed-Size: 5436
