@@ -68,6 +68,21 @@ MD5sum: 952d0dbab25401452099cc572b406b83
 SHA1: 4f5ddf012934ebda3f7c77a117eac5c690f7cf8e
 SHA256: f8dbc5a273e759652257eb0fd9c338a2107ca4b645b8fecc6342865c7de039c1
 
+Package: dnote
+Architecture: aarch64
+Installed-Size: 16032
+Maintainer: Ravener <ravener.anime@gmail.com>
+Version: 1:0.20.0-1
+Homepage: https://www.getdnote.com/
+Breaks: dnote-client
+Replaces: dnote-client
+Description: A simple command line notebook for programmers
+Filename: ./dnote_1:0.20.0-1_aarch64.deb
+Size: 4107744
+MD5sum: aad95ca0a2e795a5c30907bce0ff4427
+SHA1: 4c3a6abb59f9e9b8a645c0abc4d99179938b1dea
+SHA256: 5c7ef2ae434b374c159cb0c72a870aad2d959bdc21a7179dd02c22e30b8f5c13
+
 Package: exiftool
 Architecture: all
 Installed-Size: 18676
