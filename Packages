@@ -953,6 +953,20 @@ MD5sum: e4f5314b0e87a6360382d93c2ae262ed
 SHA1: 6e0e7154a3464aff4ae08ea469138500f1379f8d
 SHA256: 0b6801baba405103249d45926349b1f17d99a2c91be9419245b83fce9d5253ba
 
+Package: sbcl
+Architecture: aarch64
+Installed-Size: 45568
+Maintainer: @termux
+Version: 2.6.11-1
+Homepage: http://www.sbcl.org/
+Depends: zstd
+Description: A high performance Common Lisp compiler
+Filename: ./sbcl_2.6.11-1_aarch64.deb
+Size: 10149432
+MD5sum: d9ed8c17f9f70fc0fbdef34dabf58ce0
+SHA1: 7b1d7cbfd730189a4761e1fb9c2e518a2276bfee
+SHA256: 396ff15159b36e1daf7f6c47c94a2821a668a28ebe48d0af29bf47b58df55eef
+
 Package: sccache
 Architecture: aarch64
 Installed-Size: 17148
