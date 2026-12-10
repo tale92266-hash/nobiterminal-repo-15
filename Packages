@@ -71,6 +71,19 @@ MD5sum: bfc1cf601c9b55dfbb6ab5d04493a77a
 SHA1: ac8c8489eda01f2e568f693831171ebfa2111b0d
 SHA256: 9d3b5f5bdf312e0ad8a5b36aef42a45937d68051ae06293f0ff6748689e0147e
 
+Package: oh-my-posh
+Architecture: aarch64
+Installed-Size: 15176
+Maintainer: @termux
+Version: 33.4.2-1
+Homepage: https://ohmyposh.dev
+Description: A prompt theme engine for any shell.
+Filename: ./oh-my-posh_33.4.2-1_aarch64.deb
+Size: 3852128
+MD5sum: ff289fb5b5d1a8bf420825fb326e41ce
+SHA1: bb16a4c55276d7ad20d140340b4bfdec5ab0a221
+SHA256: ac513eaf2140af1278b4412d81d0ae2d4cf2404093397a956c10fbdd573ba68b
+
 Package: redis
 Architecture: aarch64
 Installed-Size: 4260
