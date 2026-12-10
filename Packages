@@ -498,6 +498,20 @@ MD5sum: c5a1d95df885376524826c536d67fa0b
 SHA1: a92e9bdd3f3be69ee5e3eaf6a01f4b56fee17839
 SHA256: ce575b5b3332e9d87a0a34710b44b6cc12017132adcb3efae297cb1a3ca4ed83
 
+Package: nala
+Architecture: aarch64
+Installed-Size: 7348
+Maintainer: @termux
+Version: 0.18.4-1
+Homepage: https://gitlab.com/volian/nala
+Depends: apt, ca-certificates
+Description: Commandline frontend for the apt package manager
+Filename: ./nala_0.18.4-1_aarch64.deb
+Size: 2360020
+MD5sum: af1072e022e2a419d4e099cadda87fa0
+SHA1: 5e3da048a58cc459d2017c2166e380390a5bcfb8
+SHA256: d47bad441109851f9cd9140038364ff41b474f3268e212cf55edd8aecbb115c3
+
 Package: neovim-nightly
 Architecture: aarch64
 Installed-Size: 34004
