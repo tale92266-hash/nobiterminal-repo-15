@@ -68,6 +68,20 @@ MD5sum: 952d0dbab25401452099cc572b406b83
 SHA1: 4f5ddf012934ebda3f7c77a117eac5c690f7cf8e
 SHA256: f8dbc5a273e759652257eb0fd9c338a2107ca4b645b8fecc6342865c7de039c1
 
+Package: exiftool
+Architecture: all
+Installed-Size: 18676
+Maintainer: @termux
+Version: 13.67-1
+Homepage: https://exiftool.org/
+Depends: perl
+Description: Utility for reading, writing and editing meta information in a wide variety of files.
+Filename: ./exiftool_13.67-1_all.deb
+Size: 3968024
+MD5sum: 754ab01864928334213a06e1ee102115
+SHA1: 41ff488a1bc7c66982acbf30b72a931212f39d06
+SHA256: 6fa9b9683fb90a587d94ebd70939445a17d6e1a3a4ed69563cde5dd5dc8f6c99
+
 Package: httrack-data
 Architecture: all
 Installed-Size: 5368
