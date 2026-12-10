@@ -266,6 +266,22 @@ MD5sum: c5a1d95df885376524826c536d67fa0b
 SHA1: a92e9bdd3f3be69ee5e3eaf6a01f4b56fee17839
 SHA256: ce575b5b3332e9d87a0a34710b44b6cc12017132adcb3efae297cb1a3ca4ed83
 
+Package: neovim
+Architecture: aarch64
+Installed-Size: 34012
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.13.0-1
+Homepage: https://neovim.io/
+Breaks: neovim-nightly
+Depends: libandroid-support, libiconv, libmsgpack, libunibilium, libuv, libvterm (>= 1:0.3-0), lua51-lpeg, luajit, luv, tree-sitter, tree-sitter-parsers, utf8proc
+Conflicts: neovim-nightly
+Description: Ambitious Vim-fork focused on extensibility and agility (nvim)
+Filename: ./neovim_0.13.0-1_aarch64.deb
+Size: 6288536
+MD5sum: 67acd080aaff7522991465da623d6983
+SHA1: 7d35ee8362c438fd9f9ec4f1babd0e07f12c0167
+SHA256: 8a899d745176c5cb181c9943a1555ac3375c512a418705f51b5ecb74e6ed4ecb
+
 Package: oh-my-posh
 Architecture: aarch64
 Installed-Size: 15176
