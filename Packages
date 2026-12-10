@@ -526,6 +526,19 @@ MD5sum: 5e05dbc27a3a4a7d5089993386fb7ff4
 SHA1: 67159d2edc0af36b4e9498d9d17667f1ad3cce1f
 SHA256: 18919d2836ae5775be83cf19c2eac678d8ae24c75639805e120be8f77a092326
 
+Package: lego
+Architecture: aarch64
+Installed-Size: 71580
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.9.0-1
+Homepage: https://github.com/go-acme/lego
+Description: Let's Encrypt/ACME client and library written in Go
+Filename: ./lego_5.9.0-1_aarch64.deb
+Size: 13734008
+MD5sum: cde4d19fa7c5209140ad543a59c68d16
+SHA1: 8a95202af3fbc11487f7673e7d9e24c235196cd1
+SHA256: e46ea53012412bd47e5c38af698ef567b49b2b163b50f29131a46e941a87994e
+
 Package: libdart
 Architecture: aarch64
 Installed-Size: 52792
