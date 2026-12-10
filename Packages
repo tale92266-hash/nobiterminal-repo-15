@@ -444,6 +444,20 @@ MD5sum: 2b5fbbb7e22138d2827dbdb1494a16f7
 SHA1: d67b09c2f70c097953ffb5695384a6e7aea98c4a
 SHA256: bf519faa00672637f7ba366185ac5f64e13ce89260b4ac688b08f5b34c19bb26
 
+Package: python-pandas
+Architecture: aarch64
+Installed-Size: 56904
+Maintainer: @termux
+Version: 3.1.2-1
+Homepage: https://pandas.pydata.org/
+Depends: libc++, python, python-numpy, python-pip
+Description: Powerful Python data analysis toolkit
+Filename: ./python-pandas_3.1.2-1_aarch64.deb
+Size: 8002836
+MD5sum: b7fb79549c3e82574b7509146ba989c6
+SHA1: 92f0e87f60e228f2eee9a50fb33133bbda33c58f
+SHA256: 0fa208173f9b74ff088bd6d379c1bde1ddc0cc927110843773d74748c2b0ec97
+
 Package: redis
 Architecture: aarch64
 Installed-Size: 4260
