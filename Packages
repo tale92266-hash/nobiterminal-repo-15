@@ -427,6 +427,19 @@ MD5sum: c4568b246927587f0872d55baa730a02
 SHA1: b6c6a7ed77ac1dc876157c2559072dc5a8e4a0e0
 SHA256: cc74c55218d027fdc3202fe5f37ab9e4fe5c726eb67cf365bc915f7621e9ea0c
 
+Package: helm
+Architecture: aarch64
+Installed-Size: 65912
+Maintainer: @termux
+Version: 4.3.3-1
+Homepage: https://helm.sh
+Description: Helm helps you manage Kubernetes applications
+Filename: ./helm_4.3.3-1_aarch64.deb
+Size: 12087252
+MD5sum: 040f3b229d4e331e848edb3a00983475
+SHA1: 1278a4ea19936d714036ed18a5579d3fb8b7fb0f
+SHA256: 8cf57f6c2fcf353cf6b5234bd26914b811b6c85918c48ac79ff6d7f7915b02b7
+
 Package: httrack-data
 Architecture: all
 Installed-Size: 5368
