@@ -658,6 +658,26 @@ MD5sum: 34cf35c4e94226965ba2ca73ed7c4699
 SHA1: c2e74cfacecaf987413df325d42828648a1a6559
 SHA256: b313776a18825fc8111f28b3c20524b26f475e9aa5169f72a87c9cdf16a42851
 
+Package: vim
+Architecture: aarch64
+Installed-Size: 35544
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 9.2.1509-1
+Homepage: https://www.vim.org
+Breaks: vim-python, vim-runtime
+Depends: libacl, libiconv, libpixman, libsodium, ncurses
+Conflicts: vim-gtk
+Recommends: diffutils, xxd
+Replaces: vim-python, vim-runtime
+Provides: vim-python
+Suggests: luajit, perl, python, ruby, tcl
+Description: Vi IMproved - enhanced vi editor
+Filename: ./vim_9.2.1509-1_aarch64.deb
+Size: 6859336
+MD5sum: 4bc89c664e431ea7e0d14555bc894844
+SHA1: 30660c34c6e994c10c2a60cc988da7a6f2fe6eca
+SHA256: c1dbc96b69ed3c44a136c119809f9448858c0758f8f1a6768195f65d3d7b64a2
+
 Package: wasmtime
 Architecture: aarch64
 Installed-Size: 41692
@@ -670,3 +690,16 @@ Size: 8579380
 MD5sum: 3d0cacb4e5318460e63ff35cf3557b8f
 SHA1: 397e85d10b202814e7482da803cd8f0d327d786a
 SHA256: 5e1b4842abc90bd45f2a75b6a1653e5a91bcceb4746e7f6761993c3baa762b98
+
+Package: xxd
+Architecture: aarch64
+Installed-Size: 68
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 9.2.1509-1
+Homepage: https://www.vim.org
+Description: Hexdump utility from vim
+Filename: ./xxd_9.2.1509-1_aarch64.deb
+Size: 13492
+MD5sum: 31b482ff5befb18eb16b68f9ee86ca83
+SHA1: 1bef001142fdc4caf9830ed357d3c5b878318215
+SHA256: 18738e33d992226b1628aa9c1156018986a49a8212fb53b837437d3192f1f524
