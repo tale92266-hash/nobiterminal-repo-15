@@ -169,6 +169,19 @@ MD5sum: d2ec0b66f313510f53b2a5fca88210d9
 SHA1: 18b4b78822dd90c1909ce070e5c4521ee71352be
 SHA256: 26032adf6dd4a89ebe08b40adf6765b157458b1b72740167492789a4abf1e201
 
+Package: miller
+Architecture: aarch64
+Installed-Size: 18836
+Maintainer: @termux
+Version: 6.24.0-1
+Homepage: https://miller.readthedocs.io/
+Description: Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON
+Filename: ./miller_6.24.0-1_aarch64.deb
+Size: 4302968
+MD5sum: c5a1d95df885376524826c536d67fa0b
+SHA1: a92e9bdd3f3be69ee5e3eaf6a01f4b56fee17839
+SHA256: ce575b5b3332e9d87a0a34710b44b6cc12017132adcb3efae297cb1a3ca4ed83
+
 Package: oh-my-posh
 Architecture: aarch64
 Installed-Size: 15176
