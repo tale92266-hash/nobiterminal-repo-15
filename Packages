@@ -387,6 +387,20 @@ MD5sum: 79cd6afa512ed616359431c1194e3b82
 SHA1: e01d27e478c45b7aebd1fd87a6b899bc0745cdd1
 SHA256: 81429ed47af25f5ed7aff35113a2af2217beefffd88970232da864bfb0923e28
 
+Package: libgnustep-base
+Architecture: aarch64
+Installed-Size: 12312
+Maintainer: @termux
+Version: 1.32.0-1
+Homepage: https://www.gnustep.org
+Depends: gnustep-make, libcurl, libc++, libffi, libgmp, libgnutls, libiconv, libicu, libxml2, libxslt, zlib
+Description: A library of general-purpose, non-graphical Objective C objects
+Filename: ./libgnustep-base_1.32.0-1_aarch64.deb
+Size: 1775588
+MD5sum: b82cb6d1ef47d040d72ce13c289df43d
+SHA1: 4869e531878bcd87c6990f66fe59e2f5b730003b
+SHA256: 9c5edba6cb97bd919ef9eb15231086a4661a1fc18ed7ee3d5fb84d995d48b64f
+
 Package: libgrpc
 Architecture: aarch64
 Installed-Size: 30952
