@@ -659,6 +659,19 @@ MD5sum: aee878ec2c3cb154a0de8a1aece60c5a
 SHA1: 21604fed7374606d2bb07aad2044f9daf1bda8f5
 SHA256: bbd7204df62079416c16d1806ea32482b06b6432f932a454c3f657d4a9095625
 
+Package: ty
+Architecture: aarch64
+Installed-Size: 31616
+Maintainer: @termux
+Version: 1.3.0-1
+Homepage: https://github.com/astral-sh/ty
+Description: An extremely fast Python type checker and language server, written in Rust
+Filename: ./ty_1.3.0-1_aarch64.deb
+Size: 10149636
+MD5sum: 971b2f67abbd86041d58091efe31584e
+SHA1: 3d9abfffb259869f2b2a947410c5db6d5eafd101
+SHA256: 74a7abeb8922c59cfd44a68b31a6451e4af117a7bbf4d2cc55a1fc19d6d4be67
+
 Package: vale
 Architecture: aarch64
 Installed-Size: 31964
