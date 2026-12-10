@@ -110,6 +110,19 @@ MD5sum: 754ab01864928334213a06e1ee102115
 SHA1: 41ff488a1bc7c66982acbf30b72a931212f39d06
 SHA256: 6fa9b9683fb90a587d94ebd70939445a17d6e1a3a4ed69563cde5dd5dc8f6c99
 
+Package: gdu
+Architecture: aarch64
+Installed-Size: 19844
+Maintainer: @termux
+Version: 6.0.0-1
+Homepage: https://github.com/dundee/gdu
+Description: Fast disk usage analyzer with console interface written in Go
+Filename: ./gdu_6.0.0-1_aarch64.deb
+Size: 5522896
+MD5sum: 50481bb8e06852b1bac82a17046cd9b1
+SHA1: 313a3f7a9af056ce4be4e1c5ebfd062717cc5600
+SHA256: 36b6c9da5adaa6b7d217d4526b0f925b99a9787e384f8e8956575c3cef2ce619
+
 Package: groonga
 Architecture: aarch64
 Installed-Size: 38304
