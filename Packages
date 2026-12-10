@@ -291,6 +291,20 @@ MD5sum: bfc1cf601c9b55dfbb6ab5d04493a77a
 SHA1: ac8c8489eda01f2e568f693831171ebfa2111b0d
 SHA256: 9d3b5f5bdf312e0ad8a5b36aef42a45937d68051ae06293f0ff6748689e0147e
 
+Package: inshellisense
+Architecture: aarch64
+Installed-Size: 89872
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.1.1-1
+Homepage: https://github.com/microsoft/inshellisense
+Depends: nodejs | nodejs-lts
+Description: IDE style command line auto complete
+Filename: ./inshellisense_0.1.1-1_aarch64.deb
+Size: 6132808
+MD5sum: 722a233bf4d820160f1e04078825bf74
+SHA1: f6f3813f7a63d983f8c7d90777bfe1d76a2aa4da
+SHA256: 7984e6664a75309e6d4f82a0b19b6cdb833e9c91b72e998a17cc4ce92985b8f6
+
 Package: jackett
 Architecture: aarch64
 Installed-Size: 14528
