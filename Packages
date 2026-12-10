@@ -1,3 +1,16 @@
+Package: algernon
+Architecture: aarch64
+Installed-Size: 55448
+Maintainer: @termux
+Version: 1.19.2-1
+Homepage: https://algernon.roboticoverlords.org/
+Description: Small self-contained web server with Lua, Markdown, QUIC, Redis and PostgreSQL support
+Filename: ./algernon_1.19.2-1_aarch64.deb
+Size: 13713620
+MD5sum: 5b5cbf4fa26b343bad1b13d5c4fce2ce
+SHA1: b45e7657487770cfdd53b1db5bd4d32fd818ec9c
+SHA256: b04854196f19413641d652e474e2c3ff8cc435fa32599f06444665762451bdac
+
 Package: azure-cli
 Architecture: aarch64
 Installed-Size: 128264
