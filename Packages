@@ -1151,6 +1151,20 @@ MD5sum: 407d5b9f7cf23ed5928a7a20c40712cb
 SHA1: 4b809adf7eff75305c0b4e86a7f7932ec6afdb1b
 SHA256: 792771addee89656f8bd1f49c94866808e0c9f7932e4a0341f56cf7fee3324a3
 
+Package: tomcat
+Architecture: all
+Installed-Size: 20160
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 11.0.30-1
+Homepage: https://tomcat.apache.org/
+Depends: openjdk-21
+Description: Open source implementation of the Jakarta Servlet, Pages and WebSocket technologies
+Filename: ./tomcat_11.0.30-1_all.deb
+Size: 13143036
+MD5sum: a7a754aa777a6dd90ca8c5824b27fb99
+SHA1: 8eb7eed6125d112d1f4302196c291a9143bb0bb4
+SHA256: 9873467b1d206d2b135c25555f4c1575cdc9f7d78c315986087cb47d423b8f29
+
 Package: trzsz-go
 Architecture: aarch64
 Installed-Size: 19484
