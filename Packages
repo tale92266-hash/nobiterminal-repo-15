@@ -1292,6 +1292,19 @@ MD5sum: 3d0cacb4e5318460e63ff35cf3557b8f
 SHA1: 397e85d10b202814e7482da803cd8f0d327d786a
 SHA256: 5e1b4842abc90bd45f2a75b6a1653e5a91bcceb4746e7f6761993c3baa762b98
 
+Package: wtfutil
+Architecture: aarch64
+Installed-Size: 75220
+Maintainer: @termux
+Version: 0.51.1-1
+Homepage: https://wtfutil.com/
+Description: The personal information dashboard for your terminal
+Filename: ./wtfutil_0.51.1-1_aarch64.deb
+Size: 13464132
+MD5sum: 6bffb8e803b6345f753620fd8b3c932c
+SHA1: b7d10683688b582581108fc834635d3f720e7ce1
+SHA256: f75ea7af14acab1e9d8b4bb2d365a028e9f8a2441be6e0fbd66ca32488f52ac0
+
 Package: xxd
 Architecture: aarch64
 Installed-Size: 68
