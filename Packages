@@ -1,3 +1,19 @@
+Package: redis
+Architecture: aarch64
+Installed-Size: 4260
+Maintainer: @termux
+Version: 1:8.12.2-1
+Homepage: https://redis.io/
+Breaks: valkey
+Depends: libandroid-execinfo, libandroid-glob, openssl
+Conflicts: valkey
+Description: In-memory data structure store used as a database, cache and message broker
+Filename: ./redis_1:8.12.2-1_aarch64.deb
+Size: 1255500
+MD5sum: d05259f4cf7fe76853cbe02b9a64dd09
+SHA1: ab9b731e52754e3b6b1008c6fbe711956066216f
+SHA256: 4aaa2fcade463d172613e3f1905823e79a4ef3714f0c94db6e57d3ee71364008
+
 Package: rust-docs
 Architecture: aarch64
 Installed-Size: 909280
