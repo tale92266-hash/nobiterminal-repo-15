@@ -396,6 +396,19 @@ MD5sum: 6289af32dd35711844a8954f1098bad6
 SHA1: 1fcf7de4f0fe4288b1517b8794a116ff70d82659
 SHA256: 4bd51a3d8cc4e05231485618c0c1db6372c66db3bd0ae61a94d6d9628efa66f1
 
+Package: gotify
+Architecture: aarch64
+Installed-Size: 67784
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 3.2.0-1
+Homepage: https://github.com/gotify/server
+Description: A simple server for sending and receiving messages in real-time per WebSocket.
+Filename: ./gotify_3.2.0-1_aarch64.deb
+Size: 16263180
+MD5sum: 0fd38e94f6c2654a73ce4ee085007ff1
+SHA1: dfcd750181ff2fdf70ccdd7e73794f43aba09805
+SHA256: a7e1edb34c0f8340a024cf4667e81cbb55b16e33c50b30a47374375c88783224
+
 Package: graphicsmagick-static
 Architecture: aarch64
 Installed-Size: 5288
