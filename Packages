@@ -67,6 +67,20 @@ MD5sum: ee8c475da926222c4586fe44a884e4b9
 SHA1: 469dbc61c1af2af7799e6a7b6412bc6e6c639e55
 SHA256: 4cfa4b7ea8a06ff90fccde8a95ecf174e5c19839d704909eb5051b014a107c53
 
+Package: cargo-leptos
+Architecture: aarch64
+Installed-Size: 37280
+Maintainer: @termux
+Version: 0.3.12-1
+Homepage: https://github.com/leptos-rs/cargo-leptos
+Depends: openssl
+Description: Build tool for the Rust framework Leptos
+Filename: ./cargo-leptos_0.3.12-1_aarch64.deb
+Size: 10029376
+MD5sum: 822d13e2ec601617795b90a0bd69569a
+SHA1: e85a76af5d01bf6f655a01381c2d2a7b087f5d28
+SHA256: b237bce42f6fe43e27e0a278de4bce7b96a7160f80cc3cd782a762500816876d
+
 Package: cookcli
 Architecture: aarch64
 Installed-Size: 26124
