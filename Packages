@@ -136,6 +136,20 @@ MD5sum: 50481bb8e06852b1bac82a17046cd9b1
 SHA1: 313a3f7a9af056ce4be4e1c5ebfd062717cc5600
 SHA256: 36b6c9da5adaa6b7d217d4526b0f925b99a9787e384f8e8956575c3cef2ce619
 
+Package: gh
+Architecture: aarch64
+Installed-Size: 42844
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 2.106.1-1
+Homepage: https://cli.github.com/
+Recommends: openssh
+Description: GitHub’s official command line tool
+Filename: ./gh_2.106.1-1_aarch64.deb
+Size: 10032520
+MD5sum: eb773994ceb5809dd6801f4a758a7744
+SHA1: b647a70d729fe9951587dca1c0111cb0b10161b9
+SHA256: 564a4f6b57a971daa2f16f8e0dff6ca64fdd606ab9df17418651de818d9ecb0f
+
 Package: go-musicfox
 Architecture: aarch64
 Installed-Size: 38432
