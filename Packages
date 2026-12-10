@@ -771,6 +771,19 @@ MD5sum: acb2786d885d83955004768aee5b680e
 SHA1: d4c198dc29b3846afe1d8a9c7df6e2f559d826f9
 SHA256: ceae391b96f1828aeeb698c0fa68dd1eecd45e64b35f4f02bca8f809ae7fa2aa
 
+Package: pyrefly
+Architecture: aarch64
+Installed-Size: 27780
+Maintainer: @AhmadNaruto
+Version: 1.5.3-1
+Homepage: https://github.com/facebook/pyrefly.git
+Description: A fast type checker and language server for Python
+Filename: ./pyrefly_1.5.3-1_aarch64.deb
+Size: 10836628
+MD5sum: 691805ac729fedfd5ecfa159210520df
+SHA1: a2bfe1ebbc4c7e5736dcf0f98cdc6078bfefb4c7
+SHA256: 8f2ec30139b5c5fd1971f6f75bf88b3fe0fdc985a02ceaeb05082c0320df1aee
+
 Package: python-grpcio
 Architecture: aarch64
 Installed-Size: 20944
