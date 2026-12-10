@@ -127,6 +127,34 @@ MD5sum: 97d46a2d1083b4f7c32fa2d8df026cdf
 SHA1: 49119e9adc622ad4b77f9b4f61a90a317aa06f51
 SHA256: 713fc110f72347f7b347f14a3c6438f33a0bbf417651f0945790bcadcdc354e2
 
+Package: librocksdb-static
+Architecture: aarch64
+Installed-Size: 42780
+Maintainer: @termux
+Version: 11.14.0-1
+Homepage: https://rocksdb.org/
+Depends: librocksdb (= 11.14.0-1)
+Description: Static libraries for librocksdb
+Filename: ./librocksdb-static_11.14.0-1_aarch64.deb
+Size: 5035492
+MD5sum: 294fe0b8ac4654e433aa84bd3af8bee0
+SHA1: 17e901f306467eb349f02ee2e1d2a99a4695cbca
+SHA256: 7715df3f30bdcec17b054d53d3b5265c4d7e34f187178c3025cd9edfc49e0318
+
+Package: librocksdb
+Architecture: aarch64
+Installed-Size: 15800
+Maintainer: @termux
+Version: 11.14.0-1
+Homepage: https://rocksdb.org/
+Depends: gflags, libc++, libsnappy
+Description: A persistent key-value store for flash and RAM storage
+Filename: ./librocksdb_11.14.0-1_aarch64.deb
+Size: 3658496
+MD5sum: d2ec0b66f313510f53b2a5fca88210d9
+SHA1: 18b4b78822dd90c1909ce070e5c4521ee71352be
+SHA256: 26032adf6dd4a89ebe08b40adf6765b157458b1b72740167492789a4abf1e201
+
 Package: oh-my-posh
 Architecture: aarch64
 Installed-Size: 15176
