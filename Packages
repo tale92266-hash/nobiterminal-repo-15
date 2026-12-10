@@ -348,6 +348,19 @@ MD5sum: d2ec0b66f313510f53b2a5fca88210d9
 SHA1: 18b4b78822dd90c1909ce070e5c4521ee71352be
 SHA256: 26032adf6dd4a89ebe08b40adf6765b157458b1b72740167492789a4abf1e201
 
+Package: mailpit
+Architecture: aarch64
+Installed-Size: 27092
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.34.1-1
+Homepage: https://mailpit.axllent.org
+Description: An email and SMTP testing tool with API for developers
+Filename: ./mailpit_1.34.1-1_aarch64.deb
+Size: 7518544
+MD5sum: a088e440df03a06d05ccd912a1274cba
+SHA1: 726973379d482a5555fd7d92b1921d1ff6d4cd16
+SHA256: 651d1d88484fa87cbc4ed1e317dcffcf795a41a7dfda548d00d046a1c6c736a9
+
 Package: matterircd
 Architecture: aarch64
 Installed-Size: 36200
