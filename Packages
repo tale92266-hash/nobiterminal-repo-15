@@ -205,6 +205,20 @@ MD5sum: 6a5d5977418680da271a60386f989b5f
 SHA1: 036027f5fd93516ac637ae81b6f2149592518c61
 SHA256: 58153d864887e9adc030930cb019732ac54293cb390c0a813c509c4664c3110a
 
+Package: gomuks
+Architecture: aarch64
+Installed-Size: 24364
+Maintainer: @termux
+Version: 26.11.1-1
+Homepage: https://go.mau.fi/gomuks
+Depends: libolm, resolv-conf
+Description: A terminal Matrix client written in Go
+Filename: ./gomuks_26.11.1-1_aarch64.deb
+Size: 6094536
+MD5sum: 2d81db78b694fd1b337bdce11885c5a1
+SHA1: 7212e2849460f4c4f0baf952ca169348f095ef04
+SHA256: fc7f45c8ba3b157538a6057093339291339906aac0106add1c0bea30ac49a1b5
+
 Package: groonga
 Architecture: aarch64
 Installed-Size: 38304
