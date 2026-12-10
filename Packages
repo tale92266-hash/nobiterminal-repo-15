@@ -311,3 +311,17 @@ Size: 5730744
 MD5sum: e4f5314b0e87a6360382d93c2ae262ed
 SHA1: 6e0e7154a3464aff4ae08ea469138500f1379f8d
 SHA256: 0b6801baba405103249d45926349b1f17d99a2c91be9419245b83fce9d5253ba
+
+Package: trzsz-go
+Architecture: aarch64
+Installed-Size: 19484
+Maintainer: @termux
+Version: 1.2.1-1
+Homepage: https://trzsz.github.io/
+Recommends: trzsz-ssh
+Description: A simple file transfer tools, similar to lrzsz ( rz / sz )
+Filename: ./trzsz-go_1.2.1-1_aarch64.deb
+Size: 3094800
+MD5sum: 02391b8a8fcc8d60325f3dc862c2451d
+SHA1: aa523923732a4722a6f62cf7318851b5595f41c5
+SHA256: 17c62b13d4a855866af828bc03ce77bed90d167fe482e55a5e91ce3e380f0811
