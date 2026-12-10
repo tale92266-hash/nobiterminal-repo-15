@@ -108,6 +108,19 @@ MD5sum: 2851dd971f09c611f179b1e2cc01a4db
 SHA1: 45e51a230d6c6b2174f70c96fb31723d55a26a1a
 SHA256: 770dcfa4db419c02859fcfa9c0c5244bdb91443222a43b9a310fc571ca46c02d
 
+Package: discordo
+Architecture: aarch64
+Installed-Size: 25564
+Maintainer: @termux
+Version: 2026.11.17+g976d7584-1
+Homepage: https://github.com/ayn2op/discordo
+Description: A lightweight, secure, and feature-rich Discord terminal client
+Filename: ./discordo_2026.11.17+g976d7584-1_aarch64.deb
+Size: 6226336
+MD5sum: c829a128da9931c800d53ebf3345ef26
+SHA1: 152811525515fa0b0a9fe07939e733af6d470c9a
+SHA256: 77a739e6761d2f98478337ceb1c093a4eab3798b89c0b4831810eadc51b7d122
+
 Package: dnote-server
 Architecture: aarch64
 Installed-Size: 14080
