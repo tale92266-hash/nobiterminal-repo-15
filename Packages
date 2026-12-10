@@ -487,6 +487,32 @@ MD5sum: ff289fb5b5d1a8bf420825fb326e41ce
 SHA1: bb16a4c55276d7ad20d140340b4bfdec5ab0a221
 SHA256: ac513eaf2140af1278b4412d81d0ae2d4cf2404093397a956c10fbdd573ba68b
 
+Package: oxfmt
+Architecture: aarch64
+Installed-Size: 7224
+Maintainer: @termux
+Version: 1.97.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript formatter
+Filename: ./oxfmt_1.97.0-1_aarch64.deb
+Size: 2131612
+MD5sum: 842aa6e76036fc6df4bd3da25281695a
+SHA1: e74e7eb431cc6ce4542b00e2f414fd0f13fcc297
+SHA256: 2302b8771fb6d008cb0e6a2da82a81fe21e81cc99f912c5953ff426c81b9d5e1
+
+Package: oxlint
+Architecture: aarch64
+Installed-Size: 15204
+Maintainer: @termux
+Version: 1.97.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript linter
+Filename: ./oxlint_1.97.0-1_aarch64.deb
+Size: 4348904
+MD5sum: eabd00cae5ccb2290ddb2038470df8a6
+SHA1: 7f05b47041ab1751e8382b9dd03d7d98d1bdb538
+SHA256: 4f262c3883364cc5608b2d19bba31b7caf0ebfc72d587268d95ddcef69fb8de5
+
 Package: proton-pass-cli
 Architecture: aarch64
 Installed-Size: 29232
