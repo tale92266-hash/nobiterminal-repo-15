@@ -28,6 +28,20 @@ MD5sum: d05259f4cf7fe76853cbe02b9a64dd09
 SHA1: ab9b731e52754e3b6b1008c6fbe711956066216f
 SHA256: 4aaa2fcade463d172613e3f1905823e79a4ef3714f0c94db6e57d3ee71364008
 
+Package: rmpc
+Architecture: aarch64
+Installed-Size: 14956
+Maintainer: @termux
+Version: 0.12.0-1
+Homepage: https://mierak.github.io/rmpc/
+Suggests: cava, ffmpeg, python-yt-dlp
+Description: A configurable TUI MPD client with album art support
+Filename: ./rmpc_0.12.0-1_aarch64.deb
+Size: 3726812
+MD5sum: b86eb04dd6d4a80ea96b81d401c28e36
+SHA1: 59f5e1b40941164b7a8d8e6a1f0dd29d7b74c16a
+SHA256: 022527db64c3b6859ccaaf7ec3090543c6ff14c99c6ec6eee190e450e100edf3
+
 Package: rust-docs
 Architecture: aarch64
 Installed-Size: 909280
