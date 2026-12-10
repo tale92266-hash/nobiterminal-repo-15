@@ -389,6 +389,20 @@ MD5sum: ff289fb5b5d1a8bf420825fb326e41ce
 SHA1: bb16a4c55276d7ad20d140340b4bfdec5ab0a221
 SHA256: ac513eaf2140af1278b4412d81d0ae2d4cf2404093397a956c10fbdd573ba68b
 
+Package: proton-pass-cli
+Architecture: aarch64
+Installed-Size: 29232
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.8.1-1
+Homepage: https://protonpass.github.io/pass-cli/
+Depends: openssl, protobuf, sqlcipher, zlib
+Description: Proton Pass Command Line Interface (CLI)
+Filename: ./proton-pass-cli_2.8.1-1_aarch64.deb
+Size: 7375340
+MD5sum: acb2786d885d83955004768aee5b680e
+SHA1: d4c198dc29b3846afe1d8a9c7df6e2f559d826f9
+SHA256: ceae391b96f1828aeeb698c0fa68dd1eecd45e64b35f4f02bca8f809ae7fa2aa
+
 Package: python-grpcio
 Architecture: aarch64
 Installed-Size: 20944
