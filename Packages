@@ -156,6 +156,19 @@ MD5sum: 97d46a2d1083b4f7c32fa2d8df026cdf
 SHA1: 49119e9adc622ad4b77f9b4f61a90a317aa06f51
 SHA256: 713fc110f72347f7b347f14a3c6438f33a0bbf417651f0945790bcadcdc354e2
 
+Package: kubelogin
+Architecture: aarch64
+Installed-Size: 16304
+Maintainer: @termux
+Version: 1.36.5-1
+Homepage: https://github.com/int128/kubelogin
+Description: A kubectl plugin for Kubernetes OpenID Connect (OIDC) authentication
+Filename: ./kubelogin_1.36.5-1_aarch64.deb
+Size: 4144804
+MD5sum: 5e05dbc27a3a4a7d5089993386fb7ff4
+SHA1: 67159d2edc0af36b4e9498d9d17667f1ad3cce1f
+SHA256: 18919d2836ae5775be83cf19c2eac678d8ae24c75639805e120be8f77a092326
+
 Package: librocksdb-static
 Architecture: aarch64
 Installed-Size: 42780
