@@ -209,6 +209,22 @@ MD5sum: 5e05dbc27a3a4a7d5089993386fb7ff4
 SHA1: 67159d2edc0af36b4e9498d9d17667f1ad3cce1f
 SHA256: 18919d2836ae5775be83cf19c2eac678d8ae24c75639805e120be8f77a092326
 
+Package: libgrpc
+Architecture: aarch64
+Installed-Size: 30952
+Maintainer: @termux
+Version: 1.86.0-1
+Homepage: https://grpc.io/
+Breaks: libgrpc-dev
+Depends: abseil-cpp, c-ares, ca-certificates, libc++, libprotobuf, libre2, openssl, protobuf, zlib
+Replaces: libgrpc-dev
+Description: High performance, open source, general RPC framework that puts mobile and HTTP/2 first
+Filename: ./libgrpc_1.86.0-1_aarch64.deb
+Size: 5911212
+MD5sum: 4bdfb298f22925bd89340296fc8950c4
+SHA1: afc9367fb4a511ac22bc18afd2a457ef753e7970
+SHA256: 8343854fc3fff26e5b6e7bea8b3ba01bd220b7fa6c90a09a71736fe7da20ecc8
+
 Package: librocksdb-static
 Architecture: aarch64
 Installed-Size: 42780
