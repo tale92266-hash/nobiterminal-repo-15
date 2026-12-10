@@ -94,6 +94,19 @@ MD5sum: 822d13e2ec601617795b90a0bd69569a
 SHA1: e85a76af5d01bf6f655a01381c2d2a7b087f5d28
 SHA256: b237bce42f6fe43e27e0a278de4bce7b96a7160f80cc3cd782a762500816876d
 
+Package: chezmoi
+Architecture: aarch64
+Installed-Size: 43944
+Maintainer: Henrik Grimler @Grimler91
+Version: 2.75.0-1
+Homepage: https://chezmoi.io
+Description: Manage your dotfiles across multiple machines
+Filename: ./chezmoi_2.75.0-1_aarch64.deb
+Size: 11111000
+MD5sum: 03b63a33aa6af32a976cd3f4638956ce
+SHA1: c4335d259bb42849843cd9c982873c08c1f3f625
+SHA256: 1d7a3a355f049f38a2da4e0fb4fd627db380ad6f55b9f73ec62e45b8d0cd5858
+
 Package: cookcli
 Architecture: aarch64
 Installed-Size: 26124
