@@ -477,6 +477,20 @@ MD5sum: e4f5314b0e87a6360382d93c2ae262ed
 SHA1: 6e0e7154a3464aff4ae08ea469138500f1379f8d
 SHA256: 0b6801baba405103249d45926349b1f17d99a2c91be9419245b83fce9d5253ba
 
+Package: sccache
+Architecture: aarch64
+Installed-Size: 17148
+Maintainer: @termux
+Version: 0.21.0-1
+Homepage: https://github.com/mozilla/sccache
+Depends: openssl
+Description: sccache is ccache with cloud storage
+Filename: ./sccache_0.21.0-1_aarch64.deb
+Size: 5583944
+MD5sum: b6150b62ba28e6f79ba011de93e87f73
+SHA1: 5a9aea4f596fe55436b00725b1e2a37dc688fdd6
+SHA256: ae977b235c3a829d70309080b86ec579849142db71be35d4c5d38d80f533d588
+
 Package: trzsz-go
 Architecture: aarch64
 Installed-Size: 19484
