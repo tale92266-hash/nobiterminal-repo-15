@@ -1,0 +1,169 @@
+Package: rust-docs
+Architecture: aarch64
+Installed-Size: 909280
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Description: Rust documentation
+Filename: ./rust-docs_1.100.1-1_aarch64.deb
+Size: 33608688
+MD5sum: 04e1e05f59c7dd62966299ec8af0b5c8
+SHA1: 53d8962daac618b4d569b5e3bd00f11027e9c046
+SHA256: ae8b44213089c3b57cd648581b27221f2090fbf73826faa3d52aeeef840b6d32
+
+Package: rust-src
+Architecture: all
+Installed-Size: 84652
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Rust source code files
+Filename: ./rust-src_1.100.1-1_all.deb
+Size: 6284016
+MD5sum: 61c5d965cafa375d0b6a3a8c87347fb4
+SHA1: 1c1808ce5c96799f51c491c0302a416d81e7325a
+SHA256: 74af93f0d8de1aef2237c2484aa244407c60c4bb2000027436d6616f0e17081b
+
+Package: rust-std-aarch64-linux-android
+Architecture: aarch64
+Installed-Size: 20304
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Component files for target aarch64-linux-android
+Filename: ./rust-std-aarch64-linux-android_1.100.1-1_aarch64.deb
+Size: 3568344
+MD5sum: fb7d2155b9fbc786407e8d21299fcb28
+SHA1: 1f0b013f2d6e69473b21eaedeeedae47adfa0388
+SHA256: 868553d0a0f4811be8f69760eea4fc18822e5871c27121a2a1a247053956de5d
+
+Package: rust-std-armv7-linux-androideabi
+Architecture: aarch64
+Installed-Size: 15064
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Component files for target armv7-linux-androideabi
+Filename: ./rust-std-armv7-linux-androideabi_1.100.1-1_aarch64.deb
+Size: 3286776
+MD5sum: f40304b3783d931223596f04a7074953
+SHA1: 1d122555c2af79ce48a31e623a6b27858669223c
+SHA256: 2ac6ab007e8fa1756756fc00eebe05205e74d85b067fd0f6ddd114d162bd3310
+
+Package: rust-std-i686-linux-android
+Architecture: aarch64
+Installed-Size: 14556
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Component files for target i686-linux-android
+Filename: ./rust-std-i686-linux-android_1.100.1-1_aarch64.deb
+Size: 3305828
+MD5sum: 310bc7d9ccc0b1909489f004b0e705c8
+SHA1: 8e27e48b3163cb11a51f4acbb88ce3aa16ebb305
+SHA256: 0eed0071b41dd2cbe60aaaa15376ac19465f901ff06b7d3d42a604dde7112833
+
+Package: rust-std-wasm32-unknown-unknown
+Architecture: all
+Installed-Size: 90356
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust-std-wasm32 (<< 1.74.1-1)
+Replaces: rust-std-wasm32 (<< 1.74.1-1)
+Description: Component files for target wasm32-unknown-unknown
+Filename: ./rust-std-wasm32-unknown-unknown_1.100.1-1_all.deb
+Size: 20856220
+MD5sum: c2e1d2c4bbf9d957059ec5c6c52cbbdb
+SHA1: 1219bac3595e27c4ea9bddf043a8c35526630999
+SHA256: f395f00ba99263f8b203375c8494129eafb7de05f108bc5147f7a32741ce20a0
+
+Package: rust-std-wasm32-wasip1
+Architecture: all
+Installed-Size: 95124
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip1
+Filename: ./rust-std-wasm32-wasip1_1.100.1-1_all.deb
+Size: 22057196
+MD5sum: 4cab61dd0679ef80e462ddd81522853f
+SHA1: 837bc56398c342eb00be20ab7caca0ed6cabae1c
+SHA256: 14ab28127e8883fbb1016671933a95c90876fc148693fc75469f166b9b34494d
+
+Package: rust-std-wasm32-wasip2
+Architecture: all
+Installed-Size: 97924
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip2
+Filename: ./rust-std-wasm32-wasip2_1.100.1-1_all.deb
+Size: 22637884
+MD5sum: ba463f79a2d4c943c2073c711a7507b8
+SHA1: a8da89e7053b704512168f7c4b343bdadc3f278a
+SHA256: 835cf5a0d88d6c4be594b27a79e4add094135cadeac12711294a58e4dd40bb0d
+
+Package: rust-std-wasm32-wasip3
+Architecture: all
+Installed-Size: 98556
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip3
+Filename: ./rust-std-wasm32-wasip3_1.100.1-1_all.deb
+Size: 22839940
+MD5sum: ba1d01169f3c4409f04a08f4d095252d
+SHA1: 1b3f61f6ccc4508386c4c676cd43340309cba3ff
+SHA256: f3d565094aaac7b9eefd4546a0e527d43ce04615831e8da53a5708941b29575c
+
+Package: rust-std-wasm32v1-none
+Architecture: all
+Installed-Size: 57668
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32v1-none
+Filename: ./rust-std-wasm32v1-none_1.100.1-1_all.deb
+Size: 12251028
+MD5sum: afe282a2020897821ebafc0fd064568a
+SHA1: b6fa302448a2b1368fc564841051b14ce2e0c757
+SHA256: b1f96b019200cbac8e25badc843ab2887e06a0a2218a61d158b6b74ead433915
+
+Package: rust-std-x86-64-linux-android
+Architecture: aarch64
+Installed-Size: 15836
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Component files for target x86_64-linux-android
+Filename: ./rust-std-x86-64-linux-android_1.100.1-1_aarch64.deb
+Size: 3188972
+MD5sum: 41a47ea400fcfdcfd358efd40180cf89
+SHA1: 1d5ba0773d0ed99ad0d8f391e32ab75aeefd8414
+SHA256: 963063c0034cde0c3b89a15c1ce1130f0555ae92cb156161ec3e51a9673c82c4
+
+Package: rustc-src
+Architecture: all
+Installed-Size: 44208
+Maintainer: @termux
+Version: 1.100.1-1
+Homepage: https://www.rust-lang.org/
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Description: Rust compiler source code files
+Filename: ./rustc-src_1.100.1-1_all.deb
+Size: 5730744
+MD5sum: e4f5314b0e87a6360382d93c2ae262ed
+SHA1: 6e0e7154a3464aff4ae08ea469138500f1379f8d
+SHA256: 0b6801baba405103249d45926349b1f17d99a2c91be9419245b83fce9d5253ba
