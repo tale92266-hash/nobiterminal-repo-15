@@ -955,6 +955,20 @@ MD5sum: 31b482ff5befb18eb16b68f9ee86ca83
 SHA1: 1bef001142fdc4caf9830ed357d3c5b878318215
 SHA256: 18738e33d992226b1628aa9c1156018986a49a8212fb53b837437d3192f1f524
 
+Package: z-push
+Architecture: all
+Installed-Size: 5156
+Maintainer: @termux
+Version: 2.8.0-1
+Homepage: https://z-push.org/
+Depends: apache2, php
+Description: An open-source application to synchronize ActiveSync compatible devices and Outlook
+Filename: ./z-push_2.8.0-1_all.deb
+Size: 578564
+MD5sum: 7d6d96fdc546d7e4e0a529ac1d0e02a5
+SHA1: 30b0038bb9b808de7ff6f04b69915de16b28c23a
+SHA256: 51290f034d2eb38e9a04f480bd677258881a903eb6586666daf6e417421c5857
+
 Package: zeronet
 Architecture: all
 Installed-Size: 6252
