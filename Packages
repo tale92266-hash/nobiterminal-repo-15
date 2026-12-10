@@ -516,6 +516,20 @@ MD5sum: b86eb04dd6d4a80ea96b81d401c28e36
 SHA1: 59f5e1b40941164b7a8d8e6a1f0dd29d7b74c16a
 SHA256: 022527db64c3b6859ccaaf7ec3090543c6ff14c99c6ec6eee190e450e100edf3
 
+Package: rust-analyzer
+Architecture: aarch64
+Installed-Size: 35884
+Maintainer: @termux
+Version: 20261207-1
+Homepage: https://rust-analyzer.github.io/
+Depends: rust-src
+Description: A Rust compiler front-end for IDEs
+Filename: ./rust-analyzer_20261207-1_aarch64.deb
+Size: 8215340
+MD5sum: a0ddc3dfd7eaef2ecc1e7ff289d2e7b5
+SHA1: a16328488b475be2b6f757d5ca99107ab0ee1f45
+SHA256: 67ed9a5b0d7fca4d2ccb333162c7695aa57d42855ad7d9496dfe944a842f7ad9
+
 Package: rust-docs
 Architecture: aarch64
 Installed-Size: 909280
