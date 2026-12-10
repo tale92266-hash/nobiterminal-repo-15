@@ -137,6 +137,19 @@ MD5sum: 5a2fb56d646ca4aed649dc141242407b
 SHA1: bbed74b422423d244eff6ffcced04e4928bf787a
 SHA256: e41f522d321beb10bf2d6628114ad26e0e81389671594b73f21222e35672cc23
 
+Package: helm-ls
+Architecture: aarch64
+Installed-Size: 44904
+Maintainer: @termux
+Version: 0.5.5-1
+Homepage: https://github.com/mrjosh/helm-ls
+Description: Language server for Helm
+Filename: ./helm-ls_0.5.5-1_aarch64.deb
+Size: 9029972
+MD5sum: c4568b246927587f0872d55baa730a02
+SHA1: b6c6a7ed77ac1dc876157c2559072dc5a8e4a0e0
+SHA256: cc74c55218d027fdc3202fe5f37ab9e4fe5c726eb67cf365bc915f7621e9ea0c
+
 Package: httrack-data
 Architecture: all
 Installed-Size: 5368
