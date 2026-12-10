@@ -783,6 +783,36 @@ MD5sum: b6150b62ba28e6f79ba011de93e87f73
 SHA1: 5a9aea4f596fe55436b00725b1e2a37dc688fdd6
 SHA256: ae977b235c3a829d70309080b86ec579849142db71be35d4c5d38d80f533d588
 
+Package: sox-static
+Architecture: aarch64
+Installed-Size: 1672
+Maintainer: @termux
+Version: 14.9.0.1-1
+Homepage: https://codeberg.org/sox_ng/sox_ng
+Depends: sox (= 14.9.0.1-1)
+Description: Static libraries for sox
+Filename: ./sox-static_14.9.0.1-1_aarch64.deb
+Size: 354664
+MD5sum: 4b577e44ea3959b274597008a45f2690
+SHA1: 61727fb57b29678a11e1626d017ca4955c3d6423
+SHA256: e454ef5afb2ef9c32118ba50818345d9cd91ef8ddcfcfd1b67088bbdc013f6b5
+
+Package: sox
+Architecture: aarch64
+Installed-Size: 1816
+Maintainer: @termux
+Version: 14.9.0.1-1
+Homepage: https://codeberg.org/sox_ng/sox_ng
+Breaks: sox-dev
+Depends: libandroid-glob, libao, libflac, libiconv, libid3tag, libltdl, libmad, libmagic, libmp3lame, libogg, libpng, libsndfile, libvorbis, opusfile, pulseaudio, speexdsp, zlib, wget
+Replaces: sox-dev
+Description: Command line utility for converting between and applying effects to various audio files formats
+Filename: ./sox_14.9.0.1-1_aarch64.deb
+Size: 619796
+MD5sum: a9b3a8ddfd92dda138d014a58243efe6
+SHA1: 9e565cb0a0e1e1b3d1df1d030eb3f090b37210d1
+SHA256: fe02513b3491f4e6145475674f4ebcb6036a72e30846846348b44673a5245939
+
 Package: trzsz-go
 Architecture: aarch64
 Installed-Size: 19484
