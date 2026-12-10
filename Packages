@@ -12,6 +12,20 @@ MD5sum: 176767747abd1a2c5d7676bf794b2269
 SHA1: 7a6dd303a9ad3b5fb167f703ff7e6e831cc0c76f
 SHA256: 74a3962ce85ec8b16a8375068bd9a92ce7517f55cc7001e43270a398d1531e65
 
+Package: binaryen
+Architecture: aarch64
+Installed-Size: 19120
+Maintainer: @termux
+Version: 134-1
+Homepage: https://github.com/WebAssembly/binaryen
+Depends: libc++
+Description: Binaryen is a compiler and toolchain infrastructure library for WebAssembly
+Filename: ./binaryen_134-1_aarch64.deb
+Size: 3779924
+MD5sum: 674e189db60cd85f4e3ec6f8862e96ac
+SHA1: 33ff2b3bdbe53f75e0677645874018fed15f29ce
+SHA256: 537024e21ecbb4b9fa3815da26dfe04528f6e2d2da0299d74986e012a5bd2323
+
 Package: cargo-binstall
 Architecture: aarch64
 Installed-Size: 10128
