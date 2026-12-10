@@ -359,6 +359,34 @@ MD5sum: 5e05dbc27a3a4a7d5089993386fb7ff4
 SHA1: 67159d2edc0af36b4e9498d9d17667f1ad3cce1f
 SHA256: 18919d2836ae5775be83cf19c2eac678d8ae24c75639805e120be8f77a092326
 
+Package: libdwarf-static
+Architecture: aarch64
+Installed-Size: 924
+Maintainer: @termux
+Version: 2.3.4-1
+Homepage: https://www.prevanders.net/dwarf.html
+Depends: libdwarf (= 2.3.4-1)
+Description: Static libraries for libdwarf
+Filename: ./libdwarf-static_2.3.4-1_aarch64.deb
+Size: 193312
+MD5sum: 8634790d31ac461db8de65a80a63ddbc
+SHA1: 27f27b88b1ae89b3b023a220b7b792fa1f87be83
+SHA256: dd97f7ebd597dcfeba4c6acddc2b827da2ac7959df16476f626f872794a6ed23
+
+Package: libdwarf
+Architecture: aarch64
+Installed-Size: 1392
+Maintainer: @termux
+Version: 2.3.4-1
+Homepage: https://www.prevanders.net/dwarf.html
+Depends: elfutils, zlib, zstd
+Description: Library for handling DWARF Debugging Information Format
+Filename: ./libdwarf_2.3.4-1_aarch64.deb
+Size: 364256
+MD5sum: 79cd6afa512ed616359431c1194e3b82
+SHA1: e01d27e478c45b7aebd1fd87a6b899bc0745cdd1
+SHA256: 81429ed47af25f5ed7aff35113a2af2217beefffd88970232da864bfb0923e28
+
 Package: libgrpc
 Architecture: aarch64
 Installed-Size: 30952
