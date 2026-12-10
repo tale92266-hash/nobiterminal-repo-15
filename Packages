@@ -12,6 +12,51 @@ MD5sum: 176767747abd1a2c5d7676bf794b2269
 SHA1: 7a6dd303a9ad3b5fb167f703ff7e6e831cc0c76f
 SHA256: 74a3962ce85ec8b16a8375068bd9a92ce7517f55cc7001e43270a398d1531e65
 
+Package: httrack-data
+Architecture: all
+Installed-Size: 5368
+Maintainer: @termux
+Version: 3.52.0-1
+Homepage: https://www.httrack.com/
+Breaks: httrack (<< 3.49.3)
+Replaces: httrack (<< 3.49.3)
+Description: Platform-independent data for httrack
+Filename: ./httrack-data_3.52.0-1_all.deb
+Size: 2864992
+MD5sum: 77d49236b61c0c028070a6b3e85a7eef
+SHA1: 1d71e5b095544a03ef1647fef323bb7d810a6ac2
+SHA256: 7f9849837335fb418a125d270d4686bfd6361df0c3c3c1a0dbbd027fc6c133cd
+
+Package: httrack-static
+Architecture: aarch64
+Installed-Size: 4076
+Maintainer: @termux
+Version: 3.52.0-1
+Homepage: https://www.httrack.com/
+Depends: httrack (= 3.52.0-1)
+Description: Static libraries for httrack
+Filename: ./httrack-static_3.52.0-1_aarch64.deb
+Size: 830796
+MD5sum: 20c49fe71dc5d7ce04296725879b4e86
+SHA1: 937d5f64db1960dedc1b685811f1f42d208ddf92
+SHA256: 5684570ca1fe7c9bdb6225d18307e244a29b730428f04f063dd2123241e66c87
+
+Package: httrack
+Architecture: aarch64
+Installed-Size: 3004
+Maintainer: @termux
+Version: 3.52.0-1
+Homepage: https://www.httrack.com/
+Breaks: httrack-dev
+Depends: httrack-data, libandroid-execinfo, libiconv, openssl, zlib
+Replaces: httrack-dev
+Description: It allows you to download a World Wide Web site from the Internet
+Filename: ./httrack_3.52.0-1_aarch64.deb
+Size: 859376
+MD5sum: bfc1cf601c9b55dfbb6ab5d04493a77a
+SHA1: ac8c8489eda01f2e568f693831171ebfa2111b0d
+SHA256: 9d3b5f5bdf312e0ad8a5b36aef42a45937d68051ae06293f0ff6748689e0147e
+
 Package: redis
 Architecture: aarch64
 Installed-Size: 4260
