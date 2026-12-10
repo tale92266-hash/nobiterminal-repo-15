@@ -168,6 +168,20 @@ MD5sum: ff289fb5b5d1a8bf420825fb326e41ce
 SHA1: bb16a4c55276d7ad20d140340b4bfdec5ab0a221
 SHA256: ac513eaf2140af1278b4412d81d0ae2d4cf2404093397a956c10fbdd573ba68b
 
+Package: python-grpcio
+Architecture: aarch64
+Installed-Size: 20944
+Maintainer: @termux
+Version: 1.86.0-1
+Homepage: https://grpc.io/
+Depends: abseil-cpp, c-ares, ca-certificates, libc++, libre2, openssl, python, python-pip, zlib
+Description: High performance, open source, general RPC framework that puts mobile and HTTP/2 first
+Filename: ./python-grpcio_1.86.0-1_aarch64.deb
+Size: 3912924
+MD5sum: 2b5fbbb7e22138d2827dbdb1494a16f7
+SHA1: d67b09c2f70c097953ffb5695384a6e7aea98c4a
+SHA256: bf519faa00672637f7ba366185ac5f64e13ce89260b4ac688b08f5b34c19bb26
+
 Package: redis
 Architecture: aarch64
 Installed-Size: 4260
