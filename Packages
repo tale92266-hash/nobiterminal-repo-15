@@ -864,6 +864,50 @@ MD5sum: 258922d09012828ee55ce993aa2fcafc
 SHA1: f2c5cfad59b0f12def76bdd720d5e3d75be7280f
 SHA256: fd0d885b7a8323a15cea5f642ed29162e7d4ea3798efab18f03e5047dd3ab86d
 
+Package: pypy-tests
+Architecture: all
+Installed-Size: 16956
+Maintainer: @licy183
+Version: 8.1.1-1
+Homepage: https://pypy.org
+Depends: pypy (= 8.1.1-1)
+Description: Test files for PyPy
+Filename: ./pypy-tests_8.1.1-1_all.deb
+Size: 2192460
+MD5sum: 6b40f121e7cbcc924f2b0628b80b0b7d
+SHA1: f37c0622a8aaeab57b75465aaf872f095c06c509
+SHA256: 2155c7576e227689a1d1c07730b632edac7cc454b7af58e52da7235a6e035169
+
+Package: pypy-tkinter
+Architecture: aarch64
+Installed-Size: 124
+Maintainer: @licy183
+Version: 8.1.1-1
+Homepage: https://pypy.org
+Depends: tk, pypy (= 8.1.1-1)
+Description: Tkinter support for PyPy
+Filename: ./pypy-tkinter_8.1.1-1_aarch64.deb
+Size: 15416
+MD5sum: e53718c485c0b71c650b89259e7d0bc4
+SHA1: 95921e654417f32355f6a5fc8062437eac6ae208
+SHA256: 0a44c6fd145704d191de4ff9369f19e0aec3191fc7dba9c256abf001904b8eaf
+
+Package: pypy
+Architecture: aarch64
+Installed-Size: 62184
+Maintainer: @licy183
+Version: 8.1.1-1
+Homepage: https://pypy.org
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, zlib
+Recommends: clang, make, pkg-config
+Suggests: pypy-tkinter
+Description: A fast, compliant alternative implementation of Python
+Filename: ./pypy_8.1.1-1_aarch64.deb
+Size: 11038996
+MD5sum: a60789381c192cd09163b03672cf11f6
+SHA1: 0a19f3d9074a740b2a587d4632685dbc12b238cd
+SHA256: 87bf59c2d52c722ded054720aa85a4d398f38c4b106bfc5f5fdb096aab34ee54
+
 Package: pyrefly
 Architecture: aarch64
 Installed-Size: 27780
