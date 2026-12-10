@@ -1,3 +1,17 @@
+Package: azure-cli
+Architecture: aarch64
+Installed-Size: 128264
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.94.1-1
+Homepage: https://learn.microsoft.com/en-us/cli/azure/
+Depends: python, python-pip, python-cryptography, python-psutil, python-bcrypt, python-pynacl
+Description: Microsoft's command-line tool for managing Azure cloud resources
+Filename: ./azure-cli_2.94.1-1_aarch64.deb
+Size: 3562496
+MD5sum: 48d2cfdfe4663961c6fdad5cde53e845
+SHA1: 8207c37bd22135c6ec7556a35ce2acb77ee1ed08
+SHA256: f29e171e315d7b589e5db36bc8e318c24b9dcc26c4be4476fc88bd3526c2731d
+
 Package: bear
 Architecture: aarch64
 Installed-Size: 4228
