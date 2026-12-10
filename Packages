@@ -1275,6 +1275,22 @@ MD5sum: 407d5b9f7cf23ed5928a7a20c40712cb
 SHA1: 4b809adf7eff75305c0b4e86a7f7932ec6afdb1b
 SHA256: 792771addee89656f8bd1f49c94866808e0c9f7932e4a0341f56cf7fee3324a3
 
+Package: tinymist
+Architecture: aarch64
+Installed-Size: 102596
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.15.14-1
+Homepage: https://myriad-dreamin.github.io/tinymist
+Breaks: typst-lsp
+Depends: openssl
+Replaces: typst-lsp
+Description: An integrated language service for Typst
+Filename: ./tinymist_0.15.14-1_aarch64.deb
+Size: 31893364
+MD5sum: 63c74c916c3bdc6a65584dfbe87b2dd9
+SHA1: 712d375f4922639c64ded24c2ce714e7963a5430
+SHA256: 2da183b785cb94ad234642a38ebe75c69fbcb671a4020f73028d161d60e96f6b
+
 Package: tomcat
 Architecture: all
 Installed-Size: 20160
