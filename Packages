@@ -882,3 +882,17 @@ Size: 13492
 MD5sum: 31b482ff5befb18eb16b68f9ee86ca83
 SHA1: 1bef001142fdc4caf9830ed357d3c5b878318215
 SHA256: 18738e33d992226b1628aa9c1156018986a49a8212fb53b837437d3192f1f524
+
+Package: zile
+Architecture: aarch64
+Installed-Size: 380
+Maintainer: @termux
+Version: 2.6.4-4
+Homepage: https://www.gnu.org/software/zile/
+Depends: glib, libgee, ncurses
+Description: Lightweight clone of the Emacs text editor
+Filename: ./zile_2.6.4-4_aarch64.deb
+Size: 111832
+MD5sum: bc79d125c2a0a27a3a12f077bebb4d79
+SHA1: 156f6e594d3aebae7a5db9b9479598745e976a7d
+SHA256: ee74b32e8b10964daed21ff9d4cf985358705fca23a1ef65318b8536e63632cf
