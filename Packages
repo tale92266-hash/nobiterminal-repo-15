@@ -266,6 +266,19 @@ MD5sum: d2ec0b66f313510f53b2a5fca88210d9
 SHA1: 18b4b78822dd90c1909ce070e5c4521ee71352be
 SHA256: 26032adf6dd4a89ebe08b40adf6765b157458b1b72740167492789a4abf1e201
 
+Package: matterircd
+Architecture: aarch64
+Installed-Size: 36200
+Maintainer: @termux
+Version: 0.36.0-1
+Homepage: https://github.com/42wim/matterircd
+Description: Connect to your mattermost or slack using your IRC-client of choice
+Filename: ./matterircd_0.36.0-1_aarch64.deb
+Size: 8400596
+MD5sum: af275d830b7f77a5529975ebcf3a6571
+SHA1: 7e5f58067b318f5a18646c2d16effaa033276ffd
+SHA256: 802088f80bad3ec7e7b2e718769c79d810e7927d4e996f1f56a60c9eb9002d51
+
 Package: miller
 Architecture: aarch64
 Installed-Size: 18836
