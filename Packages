@@ -26,6 +26,20 @@ MD5sum: ee8c475da926222c4586fe44a884e4b9
 SHA1: 469dbc61c1af2af7799e6a7b6412bc6e6c639e55
 SHA256: 4cfa4b7ea8a06ff90fccde8a95ecf174e5c19839d704909eb5051b014a107c53
 
+Package: dnote-server
+Architecture: aarch64
+Installed-Size: 14080
+Maintainer: Ravener <ravener.anime@gmail.com>
+Version: 3.5.0-1
+Homepage: https://www.getdnote.com/
+Suggests: postgresql
+Description: This package contains the Dnote server. It comprises of the web interface, the web API, and the background jobs.
+Filename: ./dnote-server_3.5.0-1_aarch64.deb
+Size: 3829476
+MD5sum: 952d0dbab25401452099cc572b406b83
+SHA1: 4f5ddf012934ebda3f7c77a117eac5c690f7cf8e
+SHA256: f8dbc5a273e759652257eb0fd9c338a2107ca4b645b8fecc6342865c7de039c1
+
 Package: httrack-data
 Architecture: all
 Installed-Size: 5368
