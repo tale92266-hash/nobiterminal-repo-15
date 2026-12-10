@@ -589,3 +589,16 @@ Size: 8334260
 MD5sum: 34cf35c4e94226965ba2ca73ed7c4699
 SHA1: c2e74cfacecaf987413df325d42828648a1a6559
 SHA256: b313776a18825fc8111f28b3c20524b26f475e9aa5169f72a87c9cdf16a42851
+
+Package: wasmtime
+Architecture: aarch64
+Installed-Size: 41692
+Maintainer: @termux
+Version: 51.0.1-1
+Homepage: https://wasmtime.dev/
+Description: A standalone runtime for WebAssembly
+Filename: ./wasmtime_51.0.1-1_aarch64.deb
+Size: 8579380
+MD5sum: 3d0cacb4e5318460e63ff35cf3557b8f
+SHA1: 397e85d10b202814e7482da803cd8f0d327d786a
+SHA256: 5e1b4842abc90bd45f2a75b6a1653e5a91bcceb4746e7f6761993c3baa762b98
