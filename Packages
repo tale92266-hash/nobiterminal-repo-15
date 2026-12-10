@@ -96,6 +96,19 @@ MD5sum: aad95ca0a2e795a5c30907bce0ff4427
 SHA1: 4c3a6abb59f9e9b8a645c0abc4d99179938b1dea
 SHA256: 5c7ef2ae434b374c159cb0c72a870aad2d959bdc21a7179dd02c22e30b8f5c13
 
+Package: doctl
+Architecture: aarch64
+Installed-Size: 40004
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.16.0-1
+Homepage: https://github.com/digitalocean/doctl
+Description: The official command line interface for the DigitalOcean API
+Filename: ./doctl_2.16.0-1_aarch64.deb
+Size: 9230624
+MD5sum: 775b1894702aaba26de21742df05998b
+SHA1: 076b20ffb9dddc4e6ac871a246190842240724a3
+SHA256: 421f8a4cb46f68377c0d59fdb7196525c67442ea2ee1096754edb68bf4abf4c7
+
 Package: exiftool
 Architecture: all
 Installed-Size: 18676
