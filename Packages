@@ -913,6 +913,21 @@ MD5sum: 31b482ff5befb18eb16b68f9ee86ca83
 SHA1: 1bef001142fdc4caf9830ed357d3c5b878318215
 SHA256: 18738e33d992226b1628aa9c1156018986a49a8212fb53b837437d3192f1f524
 
+Package: zeronet
+Architecture: all
+Installed-Size: 6252
+Maintainer: @termux
+Version: 0.7.1-10
+Homepage: https://zeronet.io/
+Depends: bash, clang, make, openssl-tool, pkg-config, python
+Recommends: tor
+Description: Decentralized websites using Bitcoin crypto and BitTorrent network
+Filename: ./zeronet_0.7.1-10_all.deb
+Size: 1106108
+MD5sum: a67da2d26858336d54468125f06197ea
+SHA1: ae95f09ebff4de8152f22d18c044f120f95c386b
+SHA256: 7f04f548267db367d254575a54dd7566b85a98f169fb1500ff3c74b6cd28a6f5
+
 Package: zile
 Architecture: aarch64
 Installed-Size: 380
