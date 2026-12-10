@@ -1,3 +1,17 @@
+Package: bear
+Architecture: aarch64
+Installed-Size: 4228
+Maintainer: Nguyen Khanh @nguynkhn
+Version: 4.3.0-1
+Homepage: https://github.com/rizsotto/Bear
+Depends: libandroid-spawn
+Description: Bear is a tool that generates a compilation database for clang tooling.
+Filename: ./bear_4.3.0-1_aarch64.deb
+Size: 1244072
+MD5sum: 176767747abd1a2c5d7676bf794b2269
+SHA1: 7a6dd303a9ad3b5fb167f703ff7e6e831cc0c76f
+SHA256: 74a3962ce85ec8b16a8375068bd9a92ce7517f55cc7001e43270a398d1531e65
+
 Package: redis
 Architecture: aarch64
 Installed-Size: 4260
