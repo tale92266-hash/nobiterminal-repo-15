@@ -108,6 +108,20 @@ MD5sum: 2851dd971f09c611f179b1e2cc01a4db
 SHA1: 45e51a230d6c6b2174f70c96fb31723d55a26a1a
 SHA256: 770dcfa4db419c02859fcfa9c0c5244bdb91443222a43b9a310fc571ca46c02d
 
+Package: darcs
+Architecture: aarch64
+Installed-Size: 48372
+Maintainer: Aditya Alok <alok@termux.dev>
+Version: 2.18.6-1
+Homepage: https://darcs.net/
+Depends: libffi, libiconv, libgmp, libandroid-posix-semaphore, libandroid-utimes, ca-certificates, ncurses, zlib
+Description: A distributed, interactive, smart revision control system
+Filename: ./darcs_2.18.6-1_aarch64.deb
+Size: 6465324
+MD5sum: fc62878aaaf55062a06ea85a05aa0d47
+SHA1: 1abfd8f4553f03c2ba16601ca96442ccfcc5187f
+SHA256: 7196807b785e1a64b2d7b5a61d602e39995586fd11b378c193ac675438f6af8a
+
 Package: discordo
 Architecture: aarch64
 Installed-Size: 25564
