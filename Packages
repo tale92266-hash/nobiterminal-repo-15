@@ -328,6 +328,19 @@ MD5sum: 6a5d5977418680da271a60386f989b5f
 SHA1: 036027f5fd93516ac637ae81b6f2149592518c61
 SHA256: 58153d864887e9adc030930cb019732ac54293cb390c0a813c509c4664c3110a
 
+Package: go-task
+Architecture: aarch64
+Installed-Size: 58192
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 3.55.0-1
+Homepage: https://github.com/go-task/task
+Description: A task runner / simpler Make alternative written in Go
+Filename: ./go-task_3.55.0-1_aarch64.deb
+Size: 11615856
+MD5sum: 59c0a2ca10b814d2c3a7deaf57464650
+SHA1: 2268c93c8e9823febfda84848497a1651ec52aac
+SHA256: ba67a09d95cd691e6c43c5bd1556b4fa07746cb26641203e24ab7ca595a89cab
+
 Package: gomuks
 Architecture: aarch64
 Installed-Size: 24364
