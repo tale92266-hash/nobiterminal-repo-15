@@ -218,6 +218,20 @@ MD5sum: eb773994ceb5809dd6801f4a758a7744
 SHA1: b647a70d729fe9951587dca1c0111cb0b10161b9
 SHA256: 564a4f6b57a971daa2f16f8e0dff6ca64fdd606ab9df17418651de818d9ecb0f
 
+Package: git-delta
+Architecture: aarch64
+Installed-Size: 5584
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.23.0-1
+Homepage: https://dandavison.github.io/delta/
+Depends: git, libgit2, oniguruma
+Description: A syntax-highlighter for git and diff output
+Filename: ./git-delta_0.23.0-1_aarch64.deb
+Size: 2165652
+MD5sum: e8ba5b058ea129c26cc987623b1d8d4b
+SHA1: f5a55a727b5c354664d64ea08ee40069562c7a21
+SHA256: 989190d50e67a69e72d0c9bbfee298f40c78265d8492bd000c11c4ff822fdfd2
+
 Package: go-musicfox
 Architecture: aarch64
 Installed-Size: 38432
