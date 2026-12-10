@@ -771,6 +771,20 @@ MD5sum: acb2786d885d83955004768aee5b680e
 SHA1: d4c198dc29b3846afe1d8a9c7df6e2f559d826f9
 SHA256: ceae391b96f1828aeeb698c0fa68dd1eecd45e64b35f4f02bca8f809ae7fa2aa
 
+Package: prowlarr
+Architecture: aarch64
+Installed-Size: 39848
+Maintainer: @termux
+Version: 3.1.0.5799-1
+Homepage: https://prowlarr.com
+Depends: aspnetcore-runtime-10.0, dotnet-host, dotnet-runtime-10.0, libesqlite3, libcurl
+Description: An indexer manager/proxy built on the popular arr stack (server)
+Filename: ./prowlarr_3.1.0.5799-1_aarch64.deb
+Size: 11239096
+MD5sum: 258922d09012828ee55ce993aa2fcafc
+SHA1: f2c5cfad59b0f12def76bdd720d5e3d75be7280f
+SHA256: fd0d885b7a8323a15cea5f642ed29162e7d4ea3798efab18f03e5047dd3ab86d
+
 Package: pyrefly
 Architecture: aarch64
 Installed-Size: 27780
