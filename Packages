@@ -667,6 +667,20 @@ MD5sum: cde4d19fa7c5209140ad543a59c68d16
 SHA1: 8a95202af3fbc11487f7673e7d9e24c235196cd1
 SHA256: e46ea53012412bd47e5c38af698ef567b49b2b163b50f29131a46e941a87994e
 
+Package: libblosc2
+Architecture: aarch64
+Installed-Size: 1116
+Maintainer: @termux
+Version: 3.9.2-1
+Homepage: https://www.blosc.org
+Depends: liblz4, zlib, zstd
+Description: A blocking, shuffling and loss-less compression library
+Filename: ./libblosc2_3.9.2-1_aarch64.deb
+Size: 314544
+MD5sum: 95762baeb65f406e61418c3a76c20631
+SHA1: 3a3fac52e4d2f5b9cdde66c7869e87573132007a
+SHA256: 928b817114c468c65e191eb3a350bf5fa4438bcfb374ec0290be672f224fb9f6
+
 Package: libdart
 Architecture: aarch64
 Installed-Size: 52792
