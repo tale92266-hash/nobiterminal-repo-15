@@ -650,6 +650,34 @@ MD5sum: 4bdfb298f22925bd89340296fc8950c4
 SHA1: afc9367fb4a511ac22bc18afd2a457ef753e7970
 SHA256: 8343854fc3fff26e5b6e7bea8b3ba01bd220b7fa6c90a09a71736fe7da20ecc8
 
+Package: libpagemaker-static
+Architecture: aarch64
+Installed-Size: 688
+Maintainer: @termux
+Version: 0.0.5-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libpagemaker
+Depends: libpagemaker (= 0.0.5-1)
+Description: Static libraries for libpagemaker
+Filename: ./libpagemaker-static_0.0.5-1_aarch64.deb
+Size: 79668
+MD5sum: f03b73a33b5ab2d9141e4978cd93bcdb
+SHA1: 711199522f4a31d6e1094de9e2138fcdc7b94407
+SHA256: caa001c7088aa65490baa828a7545f29d2b1318f669e75f930714685ab6b7275
+
+Package: libpagemaker
+Architecture: aarch64
+Installed-Size: 352
+Maintainer: @termux
+Version: 0.0.5-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libpagemaker
+Depends: librevenge
+Description: a library that parses the file format of Aldus/Adobe PageMaker documents
+Filename: ./libpagemaker_0.0.5-1_aarch64.deb
+Size: 62700
+MD5sum: 41160b8d13b592120ccb3a73649b4387
+SHA1: 8c23e10eeeb3dffdb245c8c6f53ce2e8732672d3
+SHA256: f7a297c7982939483cb72e04549b7a3dd142337bde2c311bd34dce50cf2df6b1
+
 Package: librocksdb-static
 Architecture: aarch64
 Installed-Size: 42780
