@@ -11,6 +11,22 @@ MD5sum: 5b5cbf4fa26b343bad1b13d5c4fce2ce
 SHA1: b45e7657487770cfdd53b1db5bd4d32fd818ec9c
 SHA256: b04854196f19413641d652e474e2c3ff8cc435fa32599f06444665762451bdac
 
+Package: apache2
+Architecture: aarch64
+Installed-Size: 33260
+Maintainer: @termux
+Version: 1:2.4.72-1
+Homepage: https://httpd.apache.org
+Breaks: apache2-dev
+Depends: apr, apr-util, libandroid-support, libcrypt, libnghttp2, libuuid, openssl, pcre2, zlib
+Replaces: apache2-dev
+Description: Apache Web Server
+Filename: ./apache2_1:2.4.72-1_aarch64.deb
+Size: 5540384
+MD5sum: df478d67cabac002b7892d76fd59f94d
+SHA1: 3324088d0cb7ee9351cb0ab9604e3425dbe78bf2
+SHA256: 31ef354ce7da3bd565c63baa5f167e5f646e8824f20b4f4bdd9634f4cdfebbf2
+
 Package: azure-cli
 Architecture: aarch64
 Installed-Size: 128264
