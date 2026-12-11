@@ -136,6 +136,20 @@ MD5sum: 03b63a33aa6af32a976cd3f4638956ce
 SHA1: c4335d259bb42849843cd9c982873c08c1f3f625
 SHA256: 1d7a3a355f049f38a2da4e0fb4fd627db380ad6f55b9f73ec62e45b8d0cd5858
 
+Package: composer
+Architecture: all
+Installed-Size: 3800
+Maintainer: @termux
+Version: 2.11.4-1
+Homepage: https://getcomposer.org/
+Depends: php
+Description: Dependency Manager for PHP
+Filename: ./composer_2.11.4-1_all.deb
+Size: 622516
+MD5sum: 350145f375963e73054fed0e53361e17
+SHA1: cd99b1da06b8298da60d24e370a597e67131f658
+SHA256: 146553f5dda99d0ecd8cf8bb04f704802bfff0ba172e3907a87c4ab688526015
+
 Package: cookcli
 Architecture: aarch64
 Installed-Size: 26124
