@@ -1690,6 +1690,20 @@ MD5sum: 31b482ff5befb18eb16b68f9ee86ca83
 SHA1: 1bef001142fdc4caf9830ed357d3c5b878318215
 SHA256: 18738e33d992226b1628aa9c1156018986a49a8212fb53b837437d3192f1f524
 
+Package: yoga
+Architecture: aarch64
+Installed-Size: 524
+Maintainer: @termux
+Version: 3.2.2-1
+Homepage: https://www.yogalayout.dev/
+Depends: libc++
+Description: Embeddable layout engine targeting web standards
+Filename: ./yoga_3.2.2-1_aarch64.deb
+Size: 74844
+MD5sum: 1eefb1f4bedf4ac2897d4c72bceb78ed
+SHA1: a1f719f06bcfd343548f1210b4320d357d992aac
+SHA256: 0691d5e9665295817f7b744f43b3eded6de132f6193bc12fdaed927faee7dd59
+
 Package: z-push
 Architecture: all
 Installed-Size: 5156
