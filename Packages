@@ -891,6 +891,20 @@ MD5sum: eabd00cae5ccb2290ddb2038470df8a6
 SHA1: 7f05b47041ab1751e8382b9dd03d7d98d1bdb538
 SHA256: 4f262c3883364cc5608b2d19bba31b7caf0ebfc72d587268d95ddcef69fb8de5
 
+Package: pnpm
+Architecture: aarch64
+Installed-Size: 50364
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 12.29.0-1
+Homepage: https://pnpm.io
+Depends: git, nodejs | nodejs-lts
+Description: Fast, disk space efficient package manager for JavaScript
+Filename: ./pnpm_12.29.0-1_aarch64.deb
+Size: 15790136
+MD5sum: 435c66b90845866a89c8a162c4b2f6df
+SHA1: a7a5011ce777df529083bbfdd1f1b5f5f91d9541
+SHA256: 666400bd778fd9faf737ed7a0e388c94426fa0d85c300e62226dde6b01355cc2
+
 Package: proton-pass-cli
 Architecture: aarch64
 Installed-Size: 29232
