@@ -333,6 +333,20 @@ MD5sum: 754ab01864928334213a06e1ee102115
 SHA1: 41ff488a1bc7c66982acbf30b72a931212f39d06
 SHA256: 6fa9b9683fb90a587d94ebd70939445a17d6e1a3a4ed69563cde5dd5dc8f6c99
 
+Package: frei0r-plugins
+Architecture: aarch64
+Installed-Size: 4160
+Maintainer: @termux
+Version: 3.9.0-1
+Homepage: https://www.dyne.org/software/frei0r/
+Depends: libc++, libcairo
+Description: Minimalistic plugin API for video effects
+Filename: ./frei0r-plugins_3.9.0-1_aarch64.deb
+Size: 531752
+MD5sum: e4a6b9925ae16886ac9b7b7030653d58
+SHA1: 9dc9d8a7646b5e84aaf08caece54e0ac584851dd
+SHA256: b5eadb526ab2d231d8e5d8f8e640b5fa4fd412945041d9991e0f8f934e582c10
+
 Package: gdu
 Architecture: aarch64
 Installed-Size: 19844
