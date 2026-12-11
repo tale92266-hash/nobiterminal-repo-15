@@ -205,6 +205,19 @@ MD5sum: fc62878aaaf55062a06ea85a05aa0d47
 SHA1: 1abfd8f4553f03c2ba16601ca96442ccfcc5187f
 SHA256: 7196807b785e1a64b2d7b5a61d602e39995586fd11b378c193ac675438f6af8a
 
+Package: dasel
+Architecture: aarch64
+Installed-Size: 12644
+Maintainer: @termux
+Version: 3.12.0-1
+Homepage: https://github.com/TomWright/dasel
+Description: Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single utility
+Filename: ./dasel_3.12.0-1_aarch64.deb
+Size: 3301168
+MD5sum: 80337764f8954e4f30835d319375f5eb
+SHA1: 76274c12378714ead439394b397d6d14d3d29387
+SHA256: be0cb2af1da11ef408eee5012b4f66981598d504867a0ab275d23e554986b799
+
 Package: discordo
 Architecture: aarch64
 Installed-Size: 25564
