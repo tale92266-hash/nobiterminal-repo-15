@@ -681,6 +681,20 @@ MD5sum: 95762baeb65f406e61418c3a76c20631
 SHA1: 3a3fac52e4d2f5b9cdde66c7869e87573132007a
 SHA256: 928b817114c468c65e191eb3a350bf5fa4438bcfb374ec0290be672f224fb9f6
 
+Package: libc++utilities
+Architecture: aarch64
+Installed-Size: 1020
+Maintainer: @termux
+Version: 5.38.0-1
+Homepage: https://github.com/Martchus/cpp-utilities
+Depends: boost, libc++, libiconv
+Description: Useful C++ classes and routines such as argument parser, IO and conversion utilities
+Filename: ./libc++utilities_5.38.0-1_aarch64.deb
+Size: 164884
+MD5sum: 2409a4f9f655138f94b6895f6a68dc1c
+SHA1: d16cc599e87510580895d8b3aac69704a2a2a3ac
+SHA256: 5e6ab4a13ce70d89480c3dd154598bb0582f0bea903853788797a0d334fc8932
+
 Package: libdart
 Architecture: aarch64
 Installed-Size: 52792
