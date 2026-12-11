@@ -218,6 +218,22 @@ MD5sum: 80337764f8954e4f30835d319375f5eb
 SHA1: 76274c12378714ead439394b397d6d14d3d29387
 SHA256: be0cb2af1da11ef408eee5012b4f66981598d504867a0ab275d23e554986b799
 
+Package: dbus
+Architecture: aarch64
+Installed-Size: 1744
+Maintainer: @termux
+Version: 1.16.6-1
+Homepage: https://dbus.freedesktop.org
+Breaks: dbus-dev
+Depends: libexpat, libx11
+Replaces: dbus-dev
+Description: Freedesktop.org message bus system
+Filename: ./dbus_1.16.6-1_aarch64.deb
+Size: 428244
+MD5sum: 06b517d2eb6b0b08791b64e7ce635c1e
+SHA1: 949701a5b48c8c550c7a7ffb72046d891f4ae4e1
+SHA256: 7223e9afebd4e06bdc546223ca2776c24fb83b72e2f3df329a9e339d4b656dce
+
 Package: discordo
 Architecture: aarch64
 Installed-Size: 25564
