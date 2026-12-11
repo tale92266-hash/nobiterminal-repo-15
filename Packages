@@ -853,6 +853,20 @@ MD5sum: d2ec0b66f313510f53b2a5fca88210d9
 SHA1: 18b4b78822dd90c1909ce070e5c4521ee71352be
 SHA256: 26032adf6dd4a89ebe08b40adf6765b157458b1b72740167492789a4abf1e201
 
+Package: libtdb
+Architecture: aarch64
+Installed-Size: 168
+Maintainer: @termux
+Version: 1.4.16-1
+Homepage: https://tdb.samba.org/
+Depends: libbsd
+Description: A trivial database system
+Filename: ./libtdb_1.4.16-1_aarch64.deb
+Size: 39308
+MD5sum: f5d49dfae4fd95bb55a15be767013b8d
+SHA1: 27ba58226d9056e9fc768d6df2225b66febaa2d3
+SHA256: c3f2440bba1e2f8501c9575a045a640fff8a61c6fe2d4b2f4d62f4c4315673d7
+
 Package: llama-cpp-backend-opencl
 Architecture: aarch64
 Installed-Size: 4280
@@ -1491,6 +1505,20 @@ Size: 619796
 MD5sum: a9b3a8ddfd92dda138d014a58243efe6
 SHA1: 9e565cb0a0e1e1b3d1df1d030eb3f090b37210d1
 SHA256: fe02513b3491f4e6145475674f4ebcb6036a72e30846846348b44673a5245939
+
+Package: tdb-tools
+Architecture: aarch64
+Installed-Size: 108
+Maintainer: @termux
+Version: 1.4.16-1
+Homepage: https://tdb.samba.org/
+Depends: libtdb (= 1.4.16-1)
+Description: Tools for TDB
+Filename: ./tdb-tools_1.4.16-1_aarch64.deb
+Size: 18004
+MD5sum: a09b1251afd833ccecec5039d90875b1
+SHA1: b85d76e2b4bb7a7c55a27c13c604b5fd93e8f400
+SHA256: 5e40e2595a3e100c75bb4cf8d67b3ef78d3dd0d9716442100f8a350016941923
 
 Package: tintin++
 Architecture: aarch64
