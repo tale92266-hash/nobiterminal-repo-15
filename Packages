@@ -620,6 +620,36 @@ MD5sum: 79cd6afa512ed616359431c1194e3b82
 SHA1: e01d27e478c45b7aebd1fd87a6b899bc0745cdd1
 SHA256: 81429ed47af25f5ed7aff35113a2af2217beefffd88970232da864bfb0923e28
 
+Package: libgmime-static
+Architecture: aarch64
+Installed-Size: 968
+Maintainer: @termux
+Version: 3.2.16-1
+Homepage: https://github.com/jstedfast/gmime
+Depends: libgmime (= 3.2.16-1)
+Description: Static libraries for libgmime
+Filename: ./libgmime-static_3.2.16-1_aarch64.deb
+Size: 162620
+MD5sum: 2d8e6bb7ca24ddddaec3f2a1722c2c73
+SHA1: 937d5e76a1c49917eef2f96c62c2b916f78117ec
+SHA256: a25b9abefadc36760d094a574f0ce5e861a5866404dd1e6f9e23fb8d6c7607c6
+
+Package: libgmime
+Architecture: aarch64
+Installed-Size: 2224
+Maintainer: @termux
+Version: 3.2.16-1
+Homepage: https://github.com/jstedfast/gmime
+Breaks: libgmime-dev
+Depends: glib, libiconv, libidn2, zlib
+Replaces: libgmime-dev
+Description: MIME message parser and creator
+Filename: ./libgmime_3.2.16-1_aarch64.deb
+Size: 252200
+MD5sum: 7ddd45eba675d5228f33a1b21ccfd7b6
+SHA1: 12a6f7e5ef9492b04b06f7ea1df9adcb2f362609
+SHA256: 6f9d464ec44ee4836dd835115ee8d3195105016c9b7365fa7ae9e350999442a4
+
 Package: libgnustep-base
 Architecture: aarch64
 Installed-Size: 12312
